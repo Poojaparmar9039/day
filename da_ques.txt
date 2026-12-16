@@ -4,7 +4,7 @@
 4) Second smallest element in array
 5) Check array is sorted or not
 6) Remove duplicates from sorted in-place array
-7) Missing
+7) Left rotate array by 1 places
 8) Left rotate array by d places
 9) Right rotate the array by one place
 10) Right rotate the array by d places
