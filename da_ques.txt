@@ -1,0 +1,40 @@
+1) Longest element in array
+2) Second largest in array
+3) Smallest element in array
+4) Second smallest element in array
+5) Check array is sorted or not
+6) Remove duplicates from sorted in-place array
+7) Missing
+8) Left rotate array by d places
+9) Right rotate the array by one place
+10) Right rotate the array by d places
+11) Move all zeros to end of the array
+12) Linear search
+13) Union of two arrays
+14) Intersection of two arrays
+15) Missing number
+16) Maximum consecutive ones
+17) Find the number that appears once
+18) Longest subarray of k positive elements
+19) Two sum target
+20) Sort an array of 0,1,2
+21) Majority element — brute force approach
+22) Maximum subarray sum
+23) Best time to buy and sell stock
+24) Rearrange the elements
+25) Leaders in array
+26) Missing
+27) Set matrix to zero
+28) Spiral matrix
+29) Number of subarrays with sum k
+30) Majority element n/3
+31) 3 sum
+32) 4 sum
+33) Missing
+34) Overlapping subarray
+35) Merge two sorted arrays
+36) Find repeating and missing number
+37) Count inversion
+38) Maximum product subarray
+39) Maximum product subarray
+40) Missing
